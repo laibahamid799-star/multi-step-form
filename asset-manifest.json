@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/multi-step-form/static/css/main.549e3597.css",
+    "main.js": "/multi-step-form/static/js/main.b7786b9a.js",
+    "static/js/453.40ac05ac.chunk.js": "/multi-step-form/static/js/453.40ac05ac.chunk.js",
+    "index.html": "/multi-step-form/index.html",
+    "main.549e3597.css.map": "/multi-step-form/static/css/main.549e3597.css.map",
+    "main.b7786b9a.js.map": "/multi-step-form/static/js/main.b7786b9a.js.map",
+    "453.40ac05ac.chunk.js.map": "/multi-step-form/static/js/453.40ac05ac.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.549e3597.css",
+    "static/js/main.b7786b9a.js"
+  ]
+}
