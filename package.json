@@ -18,7 +18,7 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build -r https://github.com/lawizahamid-2005/react-assignment-2.git"
+    "deploy": "gh-pages -d build -r git@github.com:laibahamid799-star/multi-step-form.git"
   },
   "eslintConfig": {
     "extends": [
@@ -40,5 +40,6 @@
   },
   "devDependencies": {
     "gh-pages": "^6.3.0"
-  }
+  },
+  "homepage": "https://laibahamid799-star.github.io/multi-step-form"
 }
